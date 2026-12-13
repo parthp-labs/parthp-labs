@@ -176,19 +176,13 @@ Embedded firmware work focused on sensor-driven flight control.
 
 ## 📊 GitHub Stats
 
-<table width="100%" align="center">
-  <tr>
-    <td width="100%" align="center">
-      <img width="100%" src="https://streak-stats.demolab.com?user=parthp-labs&theme=tokyonight&hide_border=true" />
-    </td>
-    
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthp-labs&theme=tokyonight" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=parthp-labs&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthp-labs&theme=tokyonight" alt="Profile details" />
+</p>
 
 ---
 
