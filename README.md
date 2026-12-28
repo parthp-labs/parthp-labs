@@ -10,8 +10,6 @@
 
 I’m a second-year Electronics & Computer Engineering student at KJ Somaiya School of Engineering (expected 2029). I enjoy working close to the hardware, from firmware and processor architecture to the software that makes autonomous systems sense and act.
 
-I’m **open to internships** in robotics, embedded systems and applied AI.
-
 ## `$ less projects.md`
 
 <details open>
@@ -69,6 +67,6 @@ Command parsing, pipelines, redirection and process management with `fork()`, `e
 ## `$ ./stats.sh`
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=parthp-labs&background=300A24&ring=E95420&fire=E95420&currStreakLabel=E95420&stroke=5E2750&currStreakNum=EEEEEC&sideNums=EEEEEC&sideLabels=EEEEEC&dates=D3C7CF&hide_border=true" alt="GitHub streak" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthp-labs&theme=github_dark" alt="Profile details" />
+  <img width="100%" src="https://streak-stats.demolab.com?user=parthp-labs&background=300A24&ring=E95420&fire=E95420&currStreakLabel=E95420&stroke=5E2750&currStreakNum=EEEEEC&sideNums=EEEEEC&sideLabels=EEEEEC&dates=D3C7CF&hide_border=true&card_width=700&card_height=200" alt="GitHub streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthp-labs&theme=github_dark" alt="Profile details" />
 </p>
