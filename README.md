@@ -1,66 +1,73 @@
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0f2027&height=250&section=header&text=Hi%20there,%20I'm%20Parth%20Patel&fontSize=42&fontColor=58A6FF&animation=twinkling&fontAlignY=38" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=58A6FF&center=true&vCenter=true&width=850&lines=Robotics+%7C+Embedded+Systems+%7C+ROS+2;AI%2FML+%7C+Computer+Vision+%7C+Autonomous+Systems;Electronics+%26+Computer+Engineering+Student;Building+ at+the+Intersection+of+Software+%2B+Hardware" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=58A6FF&center=true&vCenter=true&width=850&lines=Robotics+%7C+Embedded+Systems+%7C+ROS+2;AI%2FML+%7C+Computer+Vision+%7C+Autonomous+Systems;Electronics+%26+Computer+Engineering+Student;Building+at+the+Intersection+of+Software+%2B+Hardware" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍-India-58A6FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/🎓-2nd%20Year%20ECE%20Student-58A6FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/🤖-Robotics%20%26%20Embedded-58A6FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/🎓-Electronics%20%26%20Computer%20Engineering-58A6FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/🤖-Robotics%20%26%20Embedded%20Systems-58A6FF?style=flat-square" />
 </p>
 
 ---
 
 ## 👋 About Me
 
-I'm a second-year Electronics & Computer Engineering student interested in building systems where **robotics, embedded software, AI, and full-stack engineering** come together. I enjoy working across the stack — from firmware and sensor interfaces to ROS 2 software, backend services, and web dashboards.
+I'm a second-year Electronics & Computer Engineering student interested in building intelligent systems at the intersection of **robotics, embedded software, and AI**. I enjoy working close to the hardware—from low-level firmware and processor architecture to autonomous systems, perception, and the software that connects them.
 
-- 🤖 **Currently building:** A ROS 2-based autonomous search-and-rescue drone with the Odyssey Club's Space Rovers & Drones Team for NIDAR.
-- 🔧 **Embedded systems:** Working on an ESP32 bootloader and firmware-management workflow; OTA updates are currently in progress.
-- 🧠 **Exploring:** AI/ML, computer vision, state estimation, SLAM, and computer architecture.
-- 🎯 **Long-term goal:** Build intelligent autonomous robotic and embedded systems.
+- 🤖 **Currently working on:** Autonomous search-and-rescue drone software with the Odyssey Club's Space Rovers & Drones Team for NIDAR.
+- ⚙️ **Low-level systems:** Developing TinyRT, a bare-metal kernel prototype for ARM Cortex-M3.
+- 🔧 **Embedded systems:** Working on ESP32 flight-control firmware and a bootloader/OTA firmware-update workflow.
+- 🧠 **Exploring:** Applied machine learning, computer vision, state estimation, and SLAM for robotics.
+- 🎯 **Long-term goal:** Build capable autonomous robotic and embedded systems.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Programming Languages
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,javascript" />
 </p>
 
 ### Robotics, Embedded Systems & Hardware
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ros,arduino,linux" />
   <img height="48" src="https://cdn.simpleicons.org/espressif/E7352C" title="Espressif / ESP32" />
   <img height="48" src="https://cdn.simpleicons.org/platformio/F5822A" title="PlatformIO" />
 </p>
 
-**Technologies:** ROS 2, ESP32, Raspberry Pi, Jetson Orin, Pixhawk 6, FreeRTOS, PlatformIO, Gazebo, PID control, I2C, SPI, UART, WebSockets.
+**Technologies:** ROS 2, ESP32, ARM Cortex-M, FreeRTOS, PlatformIO, Raspberry Pi, Jetson, Pixhawk, MAVLink, Gazebo, PID control, IMU integration, PWM, I2C, SPI, UART, WebSockets, GNU Arm Embedded Toolchain, GDB, and QEMU.
 
-### AI, Machine Learning & Data
+### AI, Machine Learning & Computer Vision
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=sklearn" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
   <img height="48" src="https://cdn.simpleicons.org/jupyter/F37626" title="Jupyter Notebook" />
   <img height="48" src="https://cdn.simpleicons.org/pandas/150458" title="Pandas" />
   <img height="48" src="https://cdn.simpleicons.org/numpy/013243" title="NumPy" />
 </p>
 
-**Technologies:** NumPy, Pandas, scikit-learn, data preprocessing, classification, regression, model evaluation. Currently exploring YOLO-based detection, computer vision, and SLAM for robotics applications.
+**Technologies:** NumPy, Pandas, scikit-learn, TensorFlow, data preprocessing, neural networks, model evaluation, YOLO-based detection, and computer vision. Currently building deeper mathematical foundations in machine learning and exploring applications in autonomous systems.
 
 ### Web & Backend Development
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,react,redux,html,css,tailwind,vite" />
   <img height="48" src="https://cdn.simpleicons.org/jsonwebtokens/000000" title="JWT" />
-  <img height="48" src="https://cdn.simpleicons.org/stripe/008CDD" title="Stripe" />
 </p>
 
-**Technologies:** MERN stack, REST APIs, JWT authentication, Redux Toolkit, RTK Query, Tailwind CSS, Joi, Stripe.
+**Technologies:** MERN stack, REST APIs, JWT authentication, Redux Toolkit, RTK Query, and Tailwind CSS.
 
 ### Tools & Platforms
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,linux,ubuntu" />
 </p>
@@ -69,106 +76,91 @@ I'm a second-year Electronics & Computer Engineering student interested in build
 
 ## 🚀 Featured Projects
 
-### 🚁 Autonomous Search-and-Rescue Drone | Odyssey Club · NIDAR
+### 🚁 NIDAR — Autonomous Search-and-Rescue Drone
+
+**Odyssey Club · Space Rovers & Drones Team**  
 **Status: In Progress**
 
-Developing the robotics software stack for an autonomous search-and-rescue drone as part of the Odyssey Club — Space Rovers & Drones Team.
+Developing the robotics software stack for an autonomous search-and-rescue drone as part of the Odyssey Club's Space Rovers & Drones Team.
 
-- Developing a modular ROS 2 architecture with controller, PID, estimator, and motor-command components.
-- Working toward integration with **Jetson Orin** and **Pixhawk 6** hardware.
-- Exploring YOLO-based human detection and SLAM-based mapping for search scenarios in rubble.
+- Working on a modular ROS 2 architecture covering bringup, sensor integration, teleoperation, MAVLink communication, and perception.
+- Developing the communication and control interfaces between the companion computer, flight controller, and supporting systems.
+- Exploring LiDAR-based mapping, SLAM, and YOLO-based human detection for search-and-rescue scenarios.
+- Working toward integrating onboard sensing, including visual and thermal data, into the autonomy pipeline.
 
-**Tech:** ROS 2 · C++ · Python · Jetson Orin · Pixhawk 6 · Gazebo · PID · YOLO · SLAM
+**Technologies:** ROS 2 Jazzy · C++ · Python · MAVLink · ESP32-C3 · LiDAR · Gazebo · YOLO · SLAM
+
+### ⚙️ TinyRT — Bare-Metal Kernel for ARM Cortex-M3
+
+**Status: Core integration and testing completed; documentation and v1 release finalization underway**
+
+Developing a small bare-metal kernel prototype to understand processor architecture, interrupts, task management, and real-time scheduling at a low level.
+
+- Built the foundation around custom startup code, a linker script, and an exception vector table.
+- Worked on task control blocks, per-task stacks, and initial task-context construction.
+- Implemented the kernel's exception-based scheduling approach using SysTick, SVC, and PendSV.
+- Developed and tested the Cortex-M3 target using QEMU's MPS2 AN385 machine and GDB.
+- Focused on keeping the kernel modular, with clear boundaries between architecture-specific code and kernel services.
+
+**Technologies:** C · ARM Cortex-M3 · ARM Assembly · GNU Arm Embedded Toolchain · Linker Scripts · SysTick · NVIC · QEMU · GDB
+
+### 🛸 `drone_firmware` — ESP32 Quadcopter Firmware
+
+**Status: In Development**
+
+Developing modular embedded firmware for an ESP32-based quadcopter, focused on flight-control logic, sensor processing, and reliable motor control.
+
+- Working on IMU data acquisition and attitude-estimation components.
+- Implementing PID-based stabilization and PWM motor-control output.
+- Organizing firmware into modules for sensing, attitude, motors, communication, telemetry, safety, and failsafe handling.
+- Using FreeRTOS tasks to separate flight-control and communication responsibilities.
+- Developing a WebSocket-based control and telemetry interface.
+
+**Technologies:** ESP32 · C/C++ · FreeRTOS · PlatformIO · IMU · PID Control · PWM · WebSockets
+
+### 🔄 ESP32 Bootloader & OTA Firmware Update System
+
+**Status: OTA Update In Progress**
+
+Building an ESP32 firmware-management workflow that supports bootloader-based startup and wireless firmware updates.
+
+- Implemented the bootloader component as part of the firmware workflow.
+- Developing Over-the-Air (OTA) update functionality to enable firmware deployment without requiring a physical USB connection.
+- Exploring firmware update and boot flow as part of a maintainable embedded-device lifecycle.
+
+**Technologies:** ESP32 · Embedded C/C++ · PlatformIO · Firmware Management · OTA
 
 ### 🩺 Smart Health Band & Emergency Response System
+
 **Achievement: First Prize — College Project**
 
-An ESP32-based IoT health-monitoring prototype integrated with a web dashboard and AI-assisted health summaries.
+An ESP32-based wearable health-monitoring prototype connected to a web dashboard for live readings, alerts, and AI-assisted summaries.
 
-- Built an ESP32-C3 wearable prototype to monitor pulse rate and SpO₂ and transmit readings to a backend.
-- Added medication reminders and audible alerts for emergency scenarios.
-- Developed a React dashboard with live-vitals visualization, rule-based abnormality detection, and SOS event logging.
-- Integrated Google Gemini to generate understandable summaries and emergency messages.
+- Built an ESP32-C3 prototype using a MAX30100/MAX30102 pulse-oximetry sensor to collect pulse-rate and SpO₂ readings.
+- Integrated an OLED display and buzzer for local feedback and alerts.
+- Developed a React dashboard for live-vitals visualization, rule-based abnormality alerts, and SOS event logging.
+- Connected the system to a backend for data handling and integrated Google Gemini to generate readable summaries and emergency messages.
 
-**Tech:** ESP32-C3 · React · Node.js · Express.js · MongoDB · REST APIs · Google Gemini API
+**Technologies:** ESP32-C3 · MAX30100/MAX30102 · OLED · React · Node.js · Express.js · MongoDB · REST APIs · Google Gemini API
 
 [GitHub Repository](https://github.com/parthp-labs/Health-Band) · [Live Demo](https://health-band-eosin.vercel.app/)
 
-### ⚙️ ESP32 Bootloader & OTA Firmware Update System
-**Status: OTA Update In Progress**
+### 🧩 Mini Shell — Unix-Style Shell in C
 
-Working on an ESP32 firmware-management workflow.
+A lightweight command-line shell built in C to explore process management and core Unix/POSIX concepts.
 
-- Implemented the ESP32 bootloader component for the firmware workflow.
-- Developing Over-The-Air (OTA) update functionality to support wireless firmware deployment without physical access to the device.
-
-**Tech:** ESP32 · Embedded C/C++ · PlatformIO
-
-### 🚗 Auto Garage Management System
-**Status: Deployed — Real-World Client Application**
-
-A full-stack MERN application built for an auto garage and used in day-to-day business operations.
-
-- Developed modules for customers, vehicles, job cards, inventory, workers, and expenses.
-- Implemented JWT-based authentication and role-based access control.
-- Built REST APIs and a responsive React frontend using Redux Toolkit and RTK Query.
-- Added invoice/report generation and WhatsApp service-completion and payment reminders.
-
-**Tech:** MongoDB · Express.js · React.js · Node.js · Redux Toolkit · RTK Query · JWT · Tailwind CSS
-
-[Live Demo](https://autogarage-management-client.vercel.app/)
-
-### 📊 OBE Analytics UI Kit | Internship Project — Phase I
-
-Contributed to Phase I of an Outcome-Based Education (OBE) Analytics UI Kit, focused on the interface for presenting education-outcome analytics.
-
-### 🛒 Grocery Store — MERN E-Commerce Application
-
-A full-stack e-commerce application with product, user, order, and authentication workflows.
-
-- Developed REST APIs for products, users, orders, and authentication.
-- Integrated Stripe for online payments.
-- Built a responsive React frontend and managed server data using Redux Toolkit and RTK Query.
-
-**Tech:** MongoDB · Express.js · React.js · Node.js · Redux Toolkit · RTK Query · Stripe · Cloudinary
-
-[GitHub Repository](https://github.com/parthp-labs/grocery-store-mern) · [Live Demo](https://grocery-store-mern-frontend-seven.vercel.app/)
-
-### 🐍 Python File Organizer | CS50 Final Project
-
-A Python file-management utility with both graphical and command-line interfaces.
-
-- Built a PySide6 GUI and CLI for automatic file categorization and folder creation.
-- Added duplicate-file detection and automated file organization.
-
-**Tech:** Python · PySide6
-
-### 🧩 Mini Shell (C)
-
-A lightweight Unix-style command shell built in C.
-
-- Implemented command parsing, piping, and I/O redirection.
+- Implemented command parsing, pipelines, and input/output redirection.
 - Used POSIX process-management calls such as `fork()`, `exec()`, and `wait()`.
-- Added built-in commands such as `cd`, `exit`, and `pwd`.
+- Added built-in commands including `cd`, `exit`, and `pwd`.
 
-**Tech:** C · POSIX System Calls · Unix/Linux
-
-### 🛸 ESP32 Quadcopter Firmware
-
-Embedded firmware work focused on sensor-driven flight control.
-
-- Worked on IMU data acquisition and orientation estimation.
-- Implemented PID-based stabilization logic and PWM motor-control output.
-- Used FreeRTOS tasks and WebSocket-based telemetry in the firmware architecture.
-
-**Tech:** ESP32 · C/C++ · FreeRTOS · PlatformIO · PID · WebSockets
+**Technologies:** C · POSIX System Calls · Processes · Pipes · Unix/Linux
 
 ---
 
 ## 🎓 Education & Certifications
 
 - **B.Tech — Electronics & Computer Engineering**, KJ Somaiya School of Engineering (Expected 2029)
-- **CGPA:** 9.6/10
+- **CGPA:** 9.3/10
 - **CS50: Introduction to Computer Science** — Harvard (2025)
 - **Full Stack Web Development** — Udemy (2025)
 
@@ -203,3 +195,4 @@ Embedded firmware work focused on sensor-driven flight control.
 - 🔗 LinkedIn: [linkedin.com/in/parth-patel-31431436b](https://www.linkedin.com/in/parth-patel-31431436b/)
 - 📧 Email: [parthp.tech@gmail.com](mailto:parthp.tech@gmail.com)
 - 💻 GitHub: [github.com/parthp-labs](https://github.com/parthp-labs)
+
