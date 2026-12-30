@@ -69,4 +69,5 @@ Command parsing, pipelines, redirection and process management with `fork()`, `e
 <p align="center">
   <img width="100%" src="https://streak-stats.demolab.com?user=parthp-labs&background=300A24&ring=E95420&fire=E95420&currStreakLabel=E95420&stroke=5E2750&currStreakNum=EEEEEC&sideNums=EEEEEC&sideLabels=EEEEEC&dates=D3C7CF&hide_border=true&card_width=700&card_height=200" alt="GitHub streak" />
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthp-labs&theme=github_dark" alt="Profile details" />
+   <img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parthp-labs&theme=radical" alt="Most committed languages" />
 </p>
