@@ -3,7 +3,6 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/parth-patel-31431436b/"><img src="https://img.shields.io/badge/LinkedIn-300A24?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:parthp.tech@gmail.com"><img src="https://img.shields.io/badge/Email-300A24?style=for-the-badge&logo=gmail&logoColor=E95420" alt="Email" /></a>
-<a href="https://health-band-eosin.vercel.app/"><img src="https://img.shields.io/badge/Health%20Band%20demo-300A24?style=for-the-badge&logo=vercel&logoColor=E95420" alt="Health%20Band%20demo" /></a>
 </p>
 
 ## `$ cat about.md`
